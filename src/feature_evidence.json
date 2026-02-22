@@ -1,0 +1,338 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-public-landing-page-hero-section-with-uploaded-mystical-banner-image-file-00000000d4b87208bd56256b0f305a59-png-or-file-00000000d4b87208bd56256b0f305a59-1-png-live-countdown-timer-to-february-25-2025-at-8-30-pm-ist-and-prominent-enroll-now-cta-button",
+      "featureTitle": "Create a public landing page hero section with uploaded mystical banner image (file_00000000d4b87208bd56256b0f305a59.png or file_00000000d4b87208bd56256b0f305a59-1.png), live countdown timer to February 25, 2025 at 8:30 PM IST, and prominent 'Enroll Now' CTA button",
+      "files": [
+        "frontend/src/components/Hero.tsx",
+        "frontend/src/hooks/useCountdown.ts"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-about-sanjana-krishnan-section-featuring-the-professional-instructor-photo-inshot-20260222-034843248-jpg-showing-woman-in-teal-blazer-reading-tarot-cards-with-biography-content-emphasizing-credibility-and-professional-authority",
+      "featureTitle": "Create 'About Sanjana Krishnan' section featuring the professional instructor photo (InShot_20260222_034843248.jpg) showing woman in teal blazer reading tarot cards, with biography content emphasizing credibility and professional authority",
+      "files": [
+        "frontend/src/components/AboutSection.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-comprehensive-course-curriculum-section-displaying-the-complete-2-phase-program-structure-phase-1-foundation-level-tarot-basics-card-system-understanding-including-major-arcana-minor-arcana-court-cards-interpretation-skills-with-upright-reversed-meanings-spreads-including-1-card-3-card-past-present-future-spreads-practical-skills-and-phase-2-professional-level-advanced-reading-techniques-specialized-readings-for-love-relationships-career-finance-professional-spreads-including-celtic-cross-client-handling-energy-management-confidence-building",
+      "featureTitle": "Build comprehensive course curriculum section displaying the complete 2-phase program structure: Phase 1 Foundation Level (Tarot Basics, Card System Understanding including Major Arcana, Minor Arcana, Court Cards, Interpretation Skills with upright/reversed meanings, Spreads including 1-card, 3-card, Past-Present-Future spreads, Practical Skills) and Phase 2 Professional Level (Advanced Reading Techniques, Specialized Readings for love/relationships/career/finance, Professional Spreads including Celtic Cross, Client Handling, Energy Management, Confidence Building)",
+      "files": [
+        "frontend/src/components/CurriculumSection.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-iphm-uk-accredited-certification-section-highlighting-that-students-receive-internationally-recognized-iphm-uk-certification-upon-completion-with-professional-credibility-messaging-and-certification-badge-seal-visual",
+      "featureTitle": "Create IPHM UK Accredited Certification section highlighting that students receive internationally recognized IPHM UK certification upon completion, with professional credibility messaging and certification badge/seal visual",
+      "files": [
+        "frontend/src/components/CertificationSection.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-who-this-course-is-for-section-listing-target-audiences-absolute-beginners-spiritual-enthusiasts-reiki-healers-coaches-therapists-women-seeking-professional-skill-development-those-wanting-structured-tarot-mastery-with-clear-messaging-that-no-prior-experience-is-required",
+      "featureTitle": "Build 'Who This Course Is For' section listing target audiences: absolute beginners, spiritual enthusiasts, Reiki healers, coaches & therapists, women seeking professional skill development, those wanting structured tarot mastery, with clear messaging that no prior experience is required",
+      "files": [
+        "frontend/src/components/WhoIsItForSection.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-transformation-journey-section-showing-before-after-states-before-confusion-fear-of-wrong-interpretation-dependence-on-guidebooks-inconsistent-readings-vs-after-structured-clarity-confident-delivery-professional-credibility-ethical-awareness-practical-competence",
+      "featureTitle": "Create transformation journey section showing before/after states: Before (Confusion, Fear of wrong interpretation, Dependence on guidebooks, Inconsistent readings) vs After (Structured clarity, Confident delivery, Professional credibility, Ethical awareness, Practical competence)",
+      "files": [
+        "frontend/src/components/TransformationSection.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-investment-pricing-section-displaying-4-999-one-time-fee-with-clear-value-proposition-including-complete-structured-training-professional-techniques-certification-live-guidance-practical-application-with-prominent-enroll-now-cta",
+      "featureTitle": "Build investment/pricing section displaying ₹4,999 one-time fee with clear value proposition including: Complete structured training, Professional techniques, Certification, Live guidance, Practical application, with prominent 'Enroll Now' CTA",
+      "files": [
+        "frontend/src/components/PricingSection.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-urgency-section-with-batch-date-25th-february-8-30-pm-ist-limited-seats-messaging-due-to-interactive-format-and-scarcity-driven-copy-to-drive-immediate-enrollment-for-cold-meta-ad-traffic",
+      "featureTitle": "Create urgency section with batch date (25th February, 8:30 PM IST), limited seats messaging due to interactive format, and scarcity-driven copy to drive immediate enrollment for cold Meta ad traffic",
+      "files": [
+        "frontend/src/components/UrgencySection.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-comprehensive-faq-section-with-common-questions-and-answers-about-the-combined-tarot-certification-course-designed-to-address-objections-and-build-trust-for-cold-traffic",
+      "featureTitle": "Build comprehensive FAQ section with common questions and answers about the Combined Tarot Certification Course, designed to address objections and build trust for cold traffic",
+      "files": [
+        "frontend/src/components/FaqSection.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-enrollment-form-collecting-name-email-and-phone-number-with-form-validation-positioned-after-key-conversion-points-throughout-the-landing-page",
+      "featureTitle": "Create enrollment form collecting name, email, and phone number with form validation, positioned after key conversion points throughout the landing page",
+      "files": [
+        "frontend/src/components/EnrollmentForm.tsx",
+        "frontend/src/hooks/useEnrollmentSubmission.ts"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-10"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-mobile-first-responsive-design-with-fast-loading-optimized-for-meta-ads-traffic-using-tailwind-css-with-purple-mystical-theme-matching-the-uploaded-banner-images-bold-headlines-clear-visual-hierarchy-and-multiple-strategically-placed-enroll-now-ctas-throughout-the-page",
+      "featureTitle": "Implement mobile-first responsive design with fast loading optimized for Meta ads traffic, using Tailwind CSS with purple/mystical theme matching the uploaded banner images, bold headlines, clear visual hierarchy, and multiple strategically placed 'Enroll Now' CTAs throughout the page",
+      "files": [
+        "frontend/src/index.css",
+        "frontend/src/pages/LandingPage.tsx",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-11"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-admin-dashboard-protected-by-internet-identity-authentication-where-admins-can-edit-all-landing-page-content-sections-hero-text-about-sanjana-bio-curriculum-details-certification-copy-who-it-s-for-list-transformation-journey-pricing-urgency-messaging-faq-items",
+      "featureTitle": "Build admin dashboard protected by Internet Identity authentication where admins can edit all landing page content sections (hero text, about Sanjana bio, curriculum details, certification copy, who it's for list, transformation journey, pricing, urgency messaging, FAQ items)",
+      "files": [
+        "frontend/src/components/admin/ContentEditor.tsx",
+        "frontend/src/hooks/useLandingPageContent.ts",
+        "frontend/src/hooks/useUpdateLandingPageContent.ts",
+        "frontend/src/pages/AdminDashboard.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-12"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-admin-dashboard-feature-to-update-countdown-timer-target-date-and-time-allowing-admins-to-set-future-batch-dates-and-times-in-ist-timezone",
+      "featureTitle": "Implement admin dashboard feature to update countdown timer target date and time, allowing admins to set future batch dates and times in IST timezone",
+      "files": [
+        "frontend/src/components/admin/BatchDateTimeEditor.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-13"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-admin-dashboard-faq-management-interface-allowing-admins-to-add-new-faq-items-edit-existing-questions-and-answers-delete-faq-items-and-reorder-faq-items",
+      "featureTitle": "Build admin dashboard FAQ management interface allowing admins to add new FAQ items, edit existing questions and answers, delete FAQ items, and reorder FAQ items",
+      "files": [
+        "frontend/src/components/admin/FaqManager.tsx",
+        "frontend/src/hooks/useFaqMutations.ts"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-14"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-admin-dashboard-enrollment-submissions-view-displaying-all-form-submissions-name-email-phone-with-timestamp-search-filter-functionality-and-csv-export-capability",
+      "featureTitle": "Create admin dashboard enrollment submissions view displaying all form submissions (name, email, phone) with timestamp, search/filter functionality, and CSV export capability",
+      "files": [
+        "frontend/src/components/admin/EnrollmentsTable.tsx",
+        "frontend/src/hooks/useEnrollmentSubmissions.ts",
+        "frontend/src/utils/csvExport.ts"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-16"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-admin-dashboard-feature-to-toggle-visibility-of-landing-page-sections-about-curriculum-certification-who-it-s-for-transformation-faq-allowing-admins-to-show-or-hide-sections-without-deleting-content",
+      "featureTitle": "Implement admin dashboard feature to toggle visibility of landing page sections (about, curriculum, certification, who it's for, transformation, FAQ) allowing admins to show or hide sections without deleting content",
+      "files": [
+        "frontend/src/components/admin/SectionVisibilityToggle.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-17"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-render-the-three-uploaded-images-as-static-assets-in-the-frontend-instructor-photo-inshot-20260222-034843248-jpg-in-about-sanjana-section-and-hero-banner-image-file-00000000d4b87208bd56256b0f305a59-png-or-file-00000000d4b87208bd56256b0f305a59-1-png-in-hero-section-placed-in-frontend-public-assets-generated-directory",
+      "featureTitle": "Render the three uploaded images as static assets in the frontend: instructor photo (InShot_20260222_034843248.jpg) in About Sanjana section, and hero banner image (file_00000000d4b87208bd56256b0f305a59.png or file_00000000d4b87208bd56256b0f305a59-1.png) in hero section, placed in frontend/public/assets/generated directory",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-20"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

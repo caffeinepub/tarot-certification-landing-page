@@ -1,0 +1,211 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "High-converting landing page for Tarot Certification Program (₹4,999) by Sanjana Krishnan, optimized for Meta ads with countdown timer, IPHM UK certification, admin dashboard, and domain connection to www.sanjanakrishnan.com",
+  "architectural_notes": [
+    "Internet Computer canister deployment with custom domain (www.sanjanakrishnan.com) via DNS configuration",
+    "Internet Identity authentication for admin dashboard access",
+    "Mobile-first responsive design optimized for Meta ads traffic",
+    "Image storage and management for instructor photos and hero banners"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-create-a-public-landing-page-hero-section-with-uploaded-mystical-banner-image-file-00000000d4b87208bd56256b0f305a59-png-or-file-00000000d4b87208bd56256b0f305a59-1-png-live-countdown-timer-to-february-25-2025-at-8-30-pm-ist-and-prominent-enroll-now-cta-button",
+      "title": "Create a public landing page hero section with uploaded mystical banner image (file_00000000d4b87208bd56256b0f305a59.png or file_00000000d4b87208bd56256b0f305a59-1.png), live countdown timer to February 25, 2025 at 8:30 PM IST, and prominent 'Enroll Now' CTA button",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-about-sanjana-krishnan-section-featuring-the-professional-instructor-photo-inshot-20260222-034843248-jpg-showing-woman-in-teal-blazer-reading-tarot-cards-with-biography-content-emphasizing-credibility-and-professional-authority",
+      "title": "Create 'About Sanjana Krishnan' section featuring the professional instructor photo (InShot_20260222_034843248.jpg) showing woman in teal blazer reading tarot cards, with biography content emphasizing credibility and professional authority",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-comprehensive-course-curriculum-section-displaying-the-complete-2-phase-program-structure-phase-1-foundation-level-tarot-basics-card-system-understanding-including-major-arcana-minor-arcana-court-cards-interpretation-skills-with-upright-reversed-meanings-spreads-including-1-card-3-card-past-present-future-spreads-practical-skills-and-phase-2-professional-level-advanced-reading-techniques-specialized-readings-for-love-relationships-career-finance-professional-spreads-including-celtic-cross-client-handling-energy-management-confidence-building",
+      "title": "Build comprehensive course curriculum section displaying the complete 2-phase program structure: Phase 1 Foundation Level (Tarot Basics, Card System Understanding including Major Arcana, Minor Arcana, Court Cards, Interpretation Skills with upright/reversed meanings, Spreads including 1-card, 3-card, Past-Present-Future spreads, Practical Skills) and Phase 2 Professional Level (Advanced Reading Techniques, Specialized Readings for love/relationships/career/finance, Professional Spreads including Celtic Cross, Client Handling, Energy Management, Confidence Building)",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-iphm-uk-accredited-certification-section-highlighting-that-students-receive-internationally-recognized-iphm-uk-certification-upon-completion-with-professional-credibility-messaging-and-certification-badge-seal-visual",
+      "title": "Create IPHM UK Accredited Certification section highlighting that students receive internationally recognized IPHM UK certification upon completion, with professional credibility messaging and certification badge/seal visual",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-who-this-course-is-for-section-listing-target-audiences-absolute-beginners-spiritual-enthusiasts-reiki-healers-coaches-therapists-women-seeking-professional-skill-development-those-wanting-structured-tarot-mastery-with-clear-messaging-that-no-prior-experience-is-required",
+      "title": "Build 'Who This Course Is For' section listing target audiences: absolute beginners, spiritual enthusiasts, Reiki healers, coaches & therapists, women seeking professional skill development, those wanting structured tarot mastery, with clear messaging that no prior experience is required",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-transformation-journey-section-showing-before-after-states-before-confusion-fear-of-wrong-interpretation-dependence-on-guidebooks-inconsistent-readings-vs-after-structured-clarity-confident-delivery-professional-credibility-ethical-awareness-practical-competence",
+      "title": "Create transformation journey section showing before/after states: Before (Confusion, Fear of wrong interpretation, Dependence on guidebooks, Inconsistent readings) vs After (Structured clarity, Confident delivery, Professional credibility, Ethical awareness, Practical competence)",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-investment-pricing-section-displaying-4-999-one-time-fee-with-clear-value-proposition-including-complete-structured-training-professional-techniques-certification-live-guidance-practical-application-with-prominent-enroll-now-cta",
+      "title": "Build investment/pricing section displaying ₹4,999 one-time fee with clear value proposition including: Complete structured training, Professional techniques, Certification, Live guidance, Practical application, with prominent 'Enroll Now' CTA",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-urgency-section-with-batch-date-25th-february-8-30-pm-ist-limited-seats-messaging-due-to-interactive-format-and-scarcity-driven-copy-to-drive-immediate-enrollment-for-cold-meta-ad-traffic",
+      "title": "Create urgency section with batch date (25th February, 8:30 PM IST), limited seats messaging due to interactive format, and scarcity-driven copy to drive immediate enrollment for cold Meta ad traffic",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-comprehensive-faq-section-with-common-questions-and-answers-about-the-combined-tarot-certification-course-designed-to-address-objections-and-build-trust-for-cold-traffic",
+      "title": "Build comprehensive FAQ section with common questions and answers about the Combined Tarot Certification Course, designed to address objections and build trust for cold traffic",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-enrollment-form-collecting-name-email-and-phone-number-with-form-validation-positioned-after-key-conversion-points-throughout-the-landing-page",
+      "title": "Create enrollment form collecting name, email, and phone number with form validation, positioned after key conversion points throughout the landing page",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-mobile-first-responsive-design-with-fast-loading-optimized-for-meta-ads-traffic-using-tailwind-css-with-purple-mystical-theme-matching-the-uploaded-banner-images-bold-headlines-clear-visual-hierarchy-and-multiple-strategically-placed-enroll-now-ctas-throughout-the-page",
+      "title": "Implement mobile-first responsive design with fast loading optimized for Meta ads traffic, using Tailwind CSS with purple/mystical theme matching the uploaded banner images, bold headlines, clear visual hierarchy, and multiple strategically placed 'Enroll Now' CTAs throughout the page",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-admin-dashboard-protected-by-internet-identity-authentication-where-admins-can-edit-all-landing-page-content-sections-hero-text-about-sanjana-bio-curriculum-details-certification-copy-who-it-s-for-list-transformation-journey-pricing-urgency-messaging-faq-items",
+      "title": "Build admin dashboard protected by Internet Identity authentication where admins can edit all landing page content sections (hero text, about Sanjana bio, curriculum details, certification copy, who it's for list, transformation journey, pricing, urgency messaging, FAQ items)",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-admin-dashboard-feature-to-update-countdown-timer-target-date-and-time-allowing-admins-to-set-future-batch-dates-and-times-in-ist-timezone",
+      "title": "Implement admin dashboard feature to update countdown timer target date and time, allowing admins to set future batch dates and times in IST timezone",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-admin-dashboard-faq-management-interface-allowing-admins-to-add-new-faq-items-edit-existing-questions-and-answers-delete-faq-items-and-reorder-faq-items",
+      "title": "Build admin dashboard FAQ management interface allowing admins to add new FAQ items, edit existing questions and answers, delete FAQ items, and reorder FAQ items",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-admin-dashboard-enrollment-submissions-view-displaying-all-form-submissions-name-email-phone-with-timestamp-search-filter-functionality-and-csv-export-capability",
+      "title": "Create admin dashboard enrollment submissions view displaying all form submissions (name, email, phone) with timestamp, search/filter functionality, and CSV export capability",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-admin-dashboard-feature-to-toggle-visibility-of-landing-page-sections-about-curriculum-certification-who-it-s-for-transformation-faq-allowing-admins-to-show-or-hide-sections-without-deleting-content",
+      "title": "Implement admin dashboard feature to toggle visibility of landing page sections (about, curriculum, certification, who it's for, transformation, FAQ) allowing admins to show or hide sections without deleting content",
+      "reqIds": [
+        "REQ-17"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-render-the-three-uploaded-images-as-static-assets-in-the-frontend-instructor-photo-inshot-20260222-034843248-jpg-in-about-sanjana-section-and-hero-banner-image-file-00000000d4b87208bd56256b0f305a59-png-or-file-00000000d4b87208bd56256b0f305a59-1-png-in-hero-section-placed-in-frontend-public-assets-generated-directory",
+      "title": "Render the three uploaded images as static assets in the frontend: instructor photo (InShot_20260222_034843248.jpg) in About Sanjana section, and hero banner image (file_00000000d4b87208bd56256b0f305a59.png or file_00000000d4b87208bd56256b0f305a59-1.png) in hero section, placed in frontend/public/assets/generated directory",
+      "reqIds": [
+        "REQ-20"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Public landing page with hero section, countdown timer (Feb 25, 8:30 PM IST), 10+ content sections, enrollment form, and Meta ads optimization",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Admin dashboard with Internet Identity authentication for content management (edit sections, update countdown, manage FAQ, upload images, view enrollments)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Mobile-first responsive design with Tailwind CSS, purple/mystical theme, multiple CTAs, and fast loading for Meta traffic",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Integration of three uploaded images (instructor photo and hero banners) throughout landing page",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Domain setup instructions for connecting www.sanjanakrishnan.com to deployed canister",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-20",
+      "summary": "Implement admin dashboard feature to upload and manage images (instructor photo, hero banner) with ability to swap existing images with new uploads, ensuring images are stored as static assets in frontend/public/assets/generated and referenced throughout the landing page",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-23",
+      "summary": "Store all enrollment form submissions (name, email, phone, timestamp) in backend Motoko actor with stable storage to persist data across canister upgrades",
+      "reqIds": [
+        "REQ-18"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-24",
+      "summary": "Store all landing page content (hero text, about section, curriculum, certification copy, who it's for, transformation journey, pricing, urgency messaging, FAQ items, batch date/time, countdown target, section visibility toggles) in backend Motoko actor with stable storage and provide methods for authenticated admins to read and update content",
+      "reqIds": [
+        "REQ-19"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Tarot Certification Landing Page",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

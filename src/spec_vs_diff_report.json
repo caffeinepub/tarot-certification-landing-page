@@ -1,0 +1,77 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-22T15:08:55.169Z",
+  "summary": "The implementation provides a comprehensive landing page and admin dashboard for a Tarot Certification Program. Most requirements are implemented, including the landing page sections (hero, about, curriculum, certification, who it's for, transformation, pricing, urgency, FAQ), enrollment form, admin dashboard with content editing, FAQ management, section visibility toggles, and backend storage. However, there are several missing features related to image management and enrollment CSV export functionality.",
+  "missing_requirements": [
+    {
+      "id": "REQ-15",
+      "requirement": "Implement admin dashboard feature to upload and manage images (instructor photo, hero banner) with ability to swap existing images with new uploads, ensuring images are stored as static assets in frontend/public/assets/generated and referenced throughout the landing page",
+      "reason": "No image upload UI or image management functionality is implemented in the admin dashboard components. The diff shows static image references but no upload, replace, or management interface.",
+      "evidence": [
+        "frontend/src/components/admin/BatchDateTimeEditor.tsx",
+        "frontend/src/components/admin/ContentEditor.tsx",
+        "frontend/src/components/admin/FaqManager.tsx"
+      ]
+    },
+    {
+      "id": "REQ-16",
+      "requirement": "Create admin dashboard enrollment submissions view displaying all form submissions with CSV export capability",
+      "reason": "While EnrollmentsTable shows submissions and includes an Export CSV button, the CSV export utility function (exportToCSV) is imported but not shown in the diff. The implementation may be incomplete or missing.",
+      "evidence": [
+        "frontend/src/components/admin/EnrollmentsTable.tsx"
+      ]
+    },
+    {
+      "id": "REQ-16",
+      "requirement": "Admin can filter enrollments by date range",
+      "reason": "The EnrollmentsTable only implements search by name/email/phone but does not include date range filtering functionality.",
+      "evidence": [
+        "frontend/src/components/admin/EnrollmentsTable.tsx"
+      ]
+    }
+  ],
+  "hallucinated_features": [],
+  "confidence": 0.85,
+  "changed_files": [
+    "all_files_summary.json",
+    "backend/main.mo",
+    "frontend-file-summaries.txt",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/src/App.tsx",
+    "frontend/src/components/AboutSection.tsx",
+    "frontend/src/components/CertificationSection.tsx",
+    "frontend/src/components/CurriculumSection.tsx",
+    "frontend/src/components/EnrollmentForm.tsx",
+    "frontend/src/components/FaqSection.tsx",
+    "frontend/src/components/Footer.tsx",
+    "frontend/src/components/Hero.tsx",
+    "frontend/src/components/PricingSection.tsx",
+    "frontend/src/components/TransformationSection.tsx",
+    "frontend/src/components/UrgencySection.tsx",
+    "frontend/src/components/WhoIsItForSection.tsx",
+    "frontend/src/components/admin/BatchDateTimeEditor.tsx",
+    "frontend/src/components/admin/ContentEditor.tsx",
+    "frontend/src/components/admin/EnrollmentsTable.tsx",
+    "frontend/src/components/admin/FaqManager.tsx",
+    "frontend/src/components/admin/SectionVisibilityToggle.tsx",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useCountdown.ts",
+    "frontend/src/hooks/useEnrollmentSubmission.ts",
+    "frontend/src/hooks/useEnrollmentSubmissions.ts",
+    "frontend/src/hooks/useFaqMutations.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/hooks/useLandingPageContent.ts",
+    "frontend/src/hooks/useQueries.ts",
+    "frontend/src/hooks/useUpdateLandingPageContent.ts",
+    "frontend/src/index.css",
+    "frontend/src/main.tsx",
+    "frontend/src/pages/AdminDashboard.tsx",
+    "frontend/src/pages/LandingPage.tsx",
+    "frontend/src/utils/csvExport.ts",
+    "frontend/src/utils/urlParams.ts",
+    "frontend/tailwind.config.js",
+    "project_state.json"
+  ]
+}

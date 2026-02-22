@@ -1,0 +1,475 @@
+{
+  "kind": "build_request",
+  "title": "Build Professional Tarot Certification Landing Page with Admin Dashboard",
+  "projectName": "Tarot Certification",
+  "priority": "high",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a public landing page hero section with uploaded mystical banner image (file_00000000d4b87208bd56256b0f305a59.png or file_00000000d4b87208bd56256b0f305a59-1.png), live countdown timer to February 25, 2025 at 8:30 PM IST, and prominent 'Enroll Now' CTA button",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1",
+          "msg-2",
+          "msg-3"
+        ],
+        "quotes": [
+          "Hero section with live countdown timer (Feb 25, 8:30 PM IST)",
+          "Your uploaded instructor photo and hero banner image integrated beautifully"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero section displays the mystical banner image with 'Professional Tarot Certification Program' title visible",
+        "Countdown timer displays days, hours, minutes, and seconds remaining until Feb 25, 2025 8:30 PM IST",
+        "Primary 'Enroll Now' CTA button is prominently displayed in hero section",
+        "Hero section is fully responsive on mobile and desktop"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Create 'About Sanjana Krishnan' section featuring the professional instructor photo (InShot_20260222_034843248.jpg) showing woman in teal blazer reading tarot cards, with biography content emphasizing credibility and professional authority",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2",
+          "msg-3"
+        ],
+        "quotes": [
+          "Instructor photo in the 'About Sanjana Krishnan' section for credibility and trust",
+          "Professional instructor photo (woman in teal blazer reading cards)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Section displays the instructor photo prominently",
+        "Biography content is editable through admin dashboard",
+        "Layout includes professional formatting with appropriate spacing",
+        "Section is responsive on all device sizes"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Build comprehensive course curriculum section displaying the complete 2-phase program structure: Phase 1 Foundation Level (Tarot Basics, Card System Understanding including Major Arcana, Minor Arcana, Court Cards, Interpretation Skills with upright/reversed meanings, Spreads including 1-card, 3-card, Past-Present-Future spreads, Practical Skills) and Phase 2 Professional Level (Advanced Reading Techniques, Specialized Readings for love/relationships/career/finance, Professional Spreads including Celtic Cross, Client Handling, Energy Management, Confidence Building)",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "PHASE 1 – FOUNDATION LEVEL",
+          "PHASE 2 – PROFESSIONAL LEVEL",
+          "The course is divided into two major phases"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Both Phase 1 and Phase 2 are clearly delineated with all sub-topics visible",
+        "Foundation Level includes all 5 major categories with detailed bullet points",
+        "Professional Level includes all 6 major categories with detailed bullet points",
+        "Content is organized in an expandable or tabbed format for readability",
+        "Section is fully editable through admin dashboard"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Create IPHM UK Accredited Certification section highlighting that students receive internationally recognized IPHM UK certification upon completion, with professional credibility messaging and certification badge/seal visual",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "IPHM UK Accredited Certification",
+          "Recognized internationally",
+          "Adds professional credibility"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Section displays IPHM accreditation prominently with badge or seal",
+        "Content emphasizes international recognition and professional credibility",
+        "Section includes key certification benefits",
+        "Content is editable through admin dashboard"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Build 'Who This Course Is For' section listing target audiences: absolute beginners, spiritual enthusiasts, Reiki healers, coaches & therapists, women seeking professional skill development, those wanting structured tarot mastery, with clear messaging that no prior experience is required",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "WHO THIS COURSE IS FOR",
+          "Absolute beginners",
+          "No prior experience required"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Section lists all 6 target audience categories",
+        "Messaging clearly states 'No prior experience required'",
+        "Visual formatting uses icons or bullet points for clarity",
+        "Content is editable through admin dashboard"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Create transformation journey section showing before/after states: Before (Confusion, Fear of wrong interpretation, Dependence on guidebooks, Inconsistent readings) vs After (Structured clarity, Confident delivery, Professional credibility, Ethical awareness, Practical competence)",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "TRANSFORMATION JOURNEY",
+          "Before: Confusion",
+          "After: Structured clarity"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Section displays clear before/after comparison with all listed states",
+        "Visual design uses contrasting layout to emphasize transformation",
+        "Content is editable through admin dashboard",
+        "Section is mobile-responsive"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Build investment/pricing section displaying ₹4,999 one-time fee with clear value proposition including: Complete structured training, Professional techniques, Certification, Live guidance, Practical application, with prominent 'Enroll Now' CTA",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "INVESTMENT",
+          "One-Time Fee: ₹4,999",
+          "Includes: ✔ Complete structured training"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Pricing displays ₹4,999 prominently",
+        "All 5 value proposition items are listed with checkmarks",
+        "Section includes prominent 'Enroll Now' CTA button",
+        "Pricing is editable through admin dashboard",
+        "Section uses conversion-focused design with clear visual hierarchy"
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Create urgency section with batch date (25th February, 8:30 PM IST), limited seats messaging due to interactive format, and scarcity-driven copy to drive immediate enrollment for cold Meta ad traffic",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4",
+          "msg-6"
+        ],
+        "quotes": [
+          "NEXT BATCH",
+          "Live Batch Date: 25th February",
+          "Limited seats due to interactive format",
+          "high-converting landing page specifically optimized for Meta (Facebook/Instagram) ads"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Section displays batch date and time prominently",
+        "Urgency messaging includes 'Limited seats' with scarcity language",
+        "Content is optimized for cold traffic from Meta ads",
+        "Batch date and time are editable through admin dashboard"
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Build comprehensive FAQ section with common questions and answers about the Combined Tarot Certification Course, designed to address objections and build trust for cold traffic",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "FAQ section"
+        ]
+      },
+      "acceptanceCriteria": [
+        "FAQ section displays multiple Q&A pairs in expandable/accordion format",
+        "Questions address common objections (e.g., no experience required, certification validity, course format)",
+        "FAQ items are fully manageable (add/edit/delete) through admin dashboard",
+        "Section is mobile-responsive"
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "text": "Create enrollment form collecting name, email, and phone number with form validation, positioned after key conversion points throughout the landing page",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1",
+          "msg-2"
+        ],
+        "quotes": [
+          "Enrollment form collecting name, email, and phone"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Form collects exactly three fields: name, email, phone",
+        "Form includes validation (required fields, email format, phone format)",
+        "Form is positioned strategically after hero, pricing, and final CTA sections",
+        "Form submissions are stored and viewable through admin dashboard",
+        "Mobile-friendly form design with clear error states"
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "text": "Implement mobile-first responsive design with fast loading optimized for Meta ads traffic, using Tailwind CSS with purple/mystical theme matching the uploaded banner images, bold headlines, clear visual hierarchy, and multiple strategically placed 'Enroll Now' CTAs throughout the page",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-6"
+        ],
+        "quotes": [
+          "Fast-loading, mobile-first design (most Meta traffic is mobile)",
+          "Clear, bold headlines that hook attention immediately",
+          "Strong visual hierarchy with your stunning images strategically placed",
+          "Multiple conversion points with prominent CTAs"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Landing page loads in under 3 seconds on mobile",
+        "Design is mobile-first with responsive breakpoints for tablet and desktop",
+        "Purple/mystical color theme matches the uploaded banner images",
+        "At least 4 'Enroll Now' CTAs are placed strategically throughout the page",
+        "Typography uses bold, conversion-focused headlines",
+        "Visual hierarchy clearly guides users from hero to enrollment"
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "text": "Build admin dashboard protected by Internet Identity authentication where admins can edit all landing page content sections (hero text, about Sanjana bio, curriculum details, certification copy, who it's for list, transformation journey, pricing, urgency messaging, FAQ items)",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-1",
+          "msg-2"
+        ],
+        "quotes": [
+          "Admin Dashboard (protected by Internet Identity login) where you can",
+          "Update batch date and countdown timer",
+          "Edit pricing and course details",
+          "Modify all section content"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Admin dashboard requires Internet Identity login for access",
+        "Dashboard provides editable fields for all major content sections",
+        "Changes to content are immediately reflected on public landing page",
+        "Dashboard includes sections for hero, about, curriculum, certification, who it's for, transformation, pricing, urgency, and FAQ"
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "text": "Implement admin dashboard feature to update countdown timer target date and time, allowing admins to set future batch dates and times in IST timezone",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-1",
+          "msg-2"
+        ],
+        "quotes": [
+          "Update batch date and countdown timer"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Admin can set batch date and time through dashboard",
+        "Countdown timer on landing page updates to reflect new target date/time",
+        "Timezone is fixed to IST",
+        "Date picker and time picker are user-friendly"
+      ]
+    },
+    {
+      "id": "REQ-14",
+      "text": "Build admin dashboard FAQ management interface allowing admins to add new FAQ items, edit existing questions and answers, delete FAQ items, and reorder FAQ items",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-1",
+          "msg-2"
+        ],
+        "quotes": [
+          "Add/edit/delete FAQ items"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Admin can add new FAQ items with question and answer fields",
+        "Admin can edit existing FAQ questions and answers",
+        "Admin can delete FAQ items with confirmation prompt",
+        "Admin can reorder FAQ items using drag-and-drop or move up/down buttons",
+        "Changes are immediately reflected on public FAQ section"
+      ]
+    },
+    {
+      "id": "REQ-15",
+      "text": "Implement admin dashboard feature to upload and manage images (instructor photo, hero banner) with ability to swap existing images with new uploads, ensuring images are stored as static assets in frontend/public/assets/generated and referenced throughout the landing page",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-1",
+          "msg-2"
+        ],
+        "quotes": [
+          "Upload and manage images (instructor photo, testimonials, etc.)",
+          "Upload/swap images"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Admin can upload new instructor photo through dashboard",
+        "Admin can upload new hero banner image through dashboard",
+        "Uploaded images replace existing images on landing page",
+        "Images are stored in frontend/public/assets/generated directory",
+        "Image upload includes validation for file type and size",
+        "Dashboard displays current images before upload"
+      ]
+    },
+    {
+      "id": "REQ-16",
+      "text": "Create admin dashboard enrollment submissions view displaying all form submissions (name, email, phone) with timestamp, search/filter functionality, and CSV export capability",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-1",
+          "msg-2"
+        ],
+        "quotes": [
+          "View enrollment submissions",
+          "View enrollment submissions with export capability"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Dashboard displays all enrollment form submissions in table format",
+        "Table shows name, email, phone, and submission timestamp",
+        "Admin can search enrollments by name, email, or phone",
+        "Admin can filter enrollments by date range",
+        "Admin can export all enrollments as CSV file",
+        "Table is paginated for large datasets"
+      ]
+    },
+    {
+      "id": "REQ-17",
+      "text": "Implement admin dashboard feature to toggle visibility of landing page sections (about, curriculum, certification, who it's for, transformation, FAQ) allowing admins to show or hide sections without deleting content",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-1",
+          "msg-2"
+        ],
+        "quotes": [
+          "Toggle sections on/off",
+          "Toggle sections visibility"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Admin dashboard lists all major landing page sections with toggle switches",
+        "Toggling a section off hides it from public landing page",
+        "Toggling a section on makes it visible on public landing page",
+        "Hidden sections retain their content for future use",
+        "Toggle state persists across page reloads"
+      ]
+    },
+    {
+      "id": "REQ-18",
+      "text": "Store all enrollment form submissions (name, email, phone, timestamp) in backend Motoko actor with stable storage to persist data across canister upgrades",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-10"
+        ],
+        "quotes": [
+          "Enrollment form (name, email, phone)",
+          "View enrollment submissions"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Backend stores enrollment submissions with all fields (name, email, phone, timestamp)",
+        "Data is stored in stable storage to survive canister upgrades",
+        "Backend provides query method to retrieve all enrollments",
+        "Backend provides update method to add new enrollment",
+        "Enrollment data is accessible only to authenticated admins"
+      ]
+    },
+    {
+      "id": "REQ-19",
+      "text": "Store all landing page content (hero text, about section, curriculum, certification copy, who it's for, transformation journey, pricing, urgency messaging, FAQ items, batch date/time, countdown target, section visibility toggles) in backend Motoko actor with stable storage and provide methods for authenticated admins to read and update content",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-12",
+          "msg-13",
+          "msg-14",
+          "msg-17"
+        ],
+        "quotes": [
+          "Admin Dashboard where you can edit all content sections",
+          "Update batch date/time and countdown",
+          "Manage FAQ items",
+          "Toggle section visibility"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Backend stores all landing page content in stable storage",
+        "Backend provides query methods to retrieve content for public landing page",
+        "Backend provides update methods for authenticated admins to modify content",
+        "Content updates are immediately reflected when queried",
+        "Section visibility toggles are persisted in backend",
+        "FAQ items are stored as an array with add/edit/delete/reorder operations supported"
+      ]
+    },
+    {
+      "id": "REQ-20",
+      "text": "Render the three uploaded images as static assets in the frontend: instructor photo (InShot_20260222_034843248.jpg) in About Sanjana section, and hero banner image (file_00000000d4b87208bd56256b0f305a59.png or file_00000000d4b87208bd56256b0f305a59-1.png) in hero section, placed in frontend/public/assets/generated directory",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1",
+          "msg-2",
+          "msg-3"
+        ],
+        "quotes": [
+          "Your uploaded instructor photo and hero banner image integrated beautifully",
+          "The user has uploaded 3 image(s): InShot_20260222_034843248.jpg, file_00000000d4b87208bd56256b0f305a59.png, file_00000000d4b87208bd56256b0f305a59-1.png"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Instructor photo is stored at frontend/public/assets/generated/InShot_20260222_034843248.jpg",
+        "Hero banner image is stored at frontend/public/assets/generated/file_00000000d4b87208bd56256b0f305a59.png",
+        "Instructor photo is displayed in About Sanjana Krishnan section",
+        "Hero banner image is displayed in hero section with countdown timer overlay",
+        "Images are optimized for web with appropriate compression",
+        "Images are responsive and display correctly on mobile and desktop"
+      ]
+    }
+  ],
+  "constraints": [
+    "Backend must use single-actor architecture with all Motoko logic in backend/main.mo",
+    "Frontend paths in immutablePaths list (useInternetIdentity.ts, useInternetIdentity.tsx, useActor.ts, main.tsx, components/ui) are read-only and cannot be edited",
+    "Admin dashboard must be protected by Internet Identity authentication only",
+    "Landing page must be publicly accessible without authentication",
+    "All images must be stored as static assets in frontend/public/assets/generated, not routed through backend",
+    "Design must use Tailwind CSS with purple/mystical theme matching uploaded banner images",
+    "Countdown timer target must be February 25, 2025 at 8:30 PM IST",
+    "Pricing must display ₹4,999 as default but be editable through admin dashboard"
+  ],
+  "nonGoals": [
+    "Payment gateway integration (Razorpay, Stripe, etc.)",
+    "Automated email notifications to enrollees",
+    "User authentication for course participants (only admin login required)",
+    "Video hosting or course content delivery system",
+    "Real-time chat or messaging features",
+    "Social media API integrations (Twitter, Instagram, Facebook)",
+    "SMS notifications via Twilio or similar services",
+    "Multi-language support",
+    "SEO optimization beyond basic meta tags",
+    "Analytics dashboard or tracking integration"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

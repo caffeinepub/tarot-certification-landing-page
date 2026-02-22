@@ -1,0 +1,396 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Professional Tarot Certification Landing Page with Admin Dashboard",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Create public landing page hero section with mystical banner image, live countdown timer to February 25, 2025 at 8:30 PM IST, and prominent 'Enroll Now' CTA button",
+      "acceptanceCriteria": [
+        "Hero section displays the mystical banner image with 'Professional Tarot Certification Program' title visible",
+        "Countdown timer displays days, hours, minutes, and seconds remaining until Feb 25, 2025 8:30 PM IST",
+        "Primary 'Enroll Now' CTA button is prominently displayed in hero section",
+        "Hero section is fully responsive on mobile and desktop"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Hero.tsx",
+          "operation": "create",
+          "description": "Create Hero component displaying the hero banner image from frontend/public/assets/generated/file_00000000d4b87208bd56256b0f305a59.png, program title overlaid on banner, live countdown timer to February 25, 2025 8:30 PM IST using real-time state updates, and prominent 'Enroll Now' CTA button. Fetch countdown target from backend using getLandingPageContent() and calculate time remaining in IST timezone. Implement responsive layout with mobile-first design using Tailwind CSS with purple/mystical theme."
+        },
+        {
+          "path": "frontend/src/hooks/useCountdown.ts",
+          "operation": "create",
+          "description": "Create custom hook to manage countdown timer logic. Accept target timestamp as parameter, calculate time remaining (days, hours, minutes, seconds) using IST timezone, update every second using setInterval, and return formatted countdown values. Handle countdown expiration gracefully."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Create 'About Sanjana Krishnan' section featuring the professional instructor photo with biography content emphasizing credibility and professional authority",
+      "acceptanceCriteria": [
+        "Section displays the instructor photo prominently",
+        "Biography content is editable through admin dashboard",
+        "Layout includes professional formatting with appropriate spacing",
+        "Section is responsive on all device sizes"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/AboutSection.tsx",
+          "operation": "create",
+          "description": "Create AboutSection component displaying the instructor photo from frontend/public/assets/generated/InShot_20260222_034843248.jpg and biography text. Fetch aboutSanjana content from backend using getLandingPageContent() and check sectionVisibility.about flag. Implement two-column responsive layout (image left, bio text right on desktop; stacked on mobile) with professional typography and appropriate spacing using Tailwind CSS purple/mystical theme."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Build comprehensive course curriculum section displaying the complete 2-phase program structure with all Foundation and Professional Level categories",
+      "acceptanceCriteria": [
+        "Both Phase 1 and Phase 2 are clearly delineated with all sub-topics visible",
+        "Foundation Level includes all 5 major categories with detailed bullet points",
+        "Professional Level includes all 6 major categories with detailed bullet points",
+        "Content is organized in an expandable or tabbed format for readability",
+        "Section is fully editable through admin dashboard"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/CurriculumSection.tsx",
+          "operation": "create",
+          "description": "Create CurriculumSection component displaying 2-phase program structure (Phase 1 Foundation Level and Phase 2 Professional Level). Fetch curriculumDetails from backend using getLandingPageContent() and check sectionVisibility.curriculum flag. Implement accordion or tabbed interface for phase expansion using shadcn/ui Accordion component. Display all categories and bullet points with clear visual hierarchy using Tailwind CSS purple/mystical theme. Support rich text formatting for curriculum content."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Create IPHM UK Accredited Certification section highlighting internationally recognized certification with professional credibility messaging and certification badge visual",
+      "acceptanceCriteria": [
+        "Section displays IPHM accreditation prominently with badge or seal",
+        "Content emphasizes international recognition and professional credibility",
+        "Section includes key certification benefits",
+        "Content is editable through admin dashboard"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/CertificationSection.tsx",
+          "operation": "create",
+          "description": "Create CertificationSection component displaying IPHM UK accreditation badge/seal, certification benefits, and credibility messaging. Fetch certificationCopy from backend using getLandingPageContent() and check sectionVisibility.certification flag. Implement centered layout with badge visual (icon or SVG), headline, and benefit bullets using Tailwind CSS purple/mystical theme with professional design."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Build 'Who This Course Is For' section listing target audiences with clear messaging that no prior experience is required",
+      "acceptanceCriteria": [
+        "Section lists all 6 target audience categories",
+        "Messaging clearly states 'No prior experience required'",
+        "Visual formatting uses icons or bullet points for clarity",
+        "Content is editable through admin dashboard"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/WhoIsItForSection.tsx",
+          "operation": "create",
+          "description": "Create WhoIsItForSection component displaying target audience list. Fetch whoIsItForList array from backend using getLandingPageContent() and check sectionVisibility.whoIsItFor flag. Display 'No prior experience required' messaging prominently. Implement grid layout with icons/bullets for each audience category using Tailwind CSS purple/mystical theme."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Create transformation journey section showing before/after states with clear comparison layout",
+      "acceptanceCriteria": [
+        "Section displays clear before/after comparison with all listed states",
+        "Visual design uses contrasting layout to emphasize transformation",
+        "Content is editable through admin dashboard",
+        "Section is mobile-responsive"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/TransformationSection.tsx",
+          "operation": "create",
+          "description": "Create TransformationSection component displaying before/after transformation states. Fetch transformationJourney content from backend using getLandingPageContent() and check sectionVisibility.transformation flag. Implement two-column comparison layout (Before left, After right on desktop; stacked on mobile) with contrasting visual styling to emphasize transformation using Tailwind CSS purple/mystical theme."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Build investment/pricing section displaying ₹4,999 one-time fee with clear value proposition and prominent 'Enroll Now' CTA",
+      "acceptanceCriteria": [
+        "Pricing displays ₹4,999 prominently",
+        "All 5 value proposition items are listed with checkmarks",
+        "Section includes prominent 'Enroll Now' CTA button",
+        "Pricing is editable through admin dashboard",
+        "Section uses conversion-focused design with clear visual hierarchy"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/PricingSection.tsx",
+          "operation": "create",
+          "description": "Create PricingSection component displaying pricing (₹4,999 default), value proposition items with checkmarks, and 'Enroll Now' CTA. Fetch pricing content from backend using getLandingPageContent(). Implement conversion-focused centered card layout with bold pricing headline, checkmark list, and prominent CTA button using Tailwind CSS purple/mystical theme with visual hierarchy optimized for conversions."
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Create urgency section with batch date, limited seats messaging, and scarcity-driven copy to drive immediate enrollment for Meta ad traffic",
+      "acceptanceCriteria": [
+        "Section displays batch date and time prominently",
+        "Urgency messaging includes 'Limited seats' with scarcity language",
+        "Content is optimized for cold traffic from Meta ads",
+        "Batch date and time are editable through admin dashboard"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/UrgencySection.tsx",
+          "operation": "create",
+          "description": "Create UrgencySection component displaying batch date (25th February, 8:30 PM IST), limited seats messaging, and scarcity-driven copy. Fetch urgencyMessaging and batchDateTime from backend using getLandingPageContent(). Format batch date/time in human-readable IST format. Implement high-contrast design with bold headlines and urgency indicators using Tailwind CSS purple/mystical theme optimized for cold Meta ad traffic conversions."
+        }
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "summary": "Build comprehensive FAQ section with common questions and answers displayed in expandable accordion format",
+      "acceptanceCriteria": [
+        "FAQ section displays multiple Q&A pairs in expandable/accordion format",
+        "Questions address common objections (e.g., no experience required, certification validity, course format)",
+        "FAQ items are fully manageable (add/edit/delete) through admin dashboard",
+        "Section is mobile-responsive"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/FaqSection.tsx",
+          "operation": "create",
+          "description": "Create FaqSection component displaying FAQ items in accordion format. Fetch faqs array from backend using getLandingPageContent() and check sectionVisibility.faq flag. Implement expandable accordion using shadcn/ui Accordion component, sorted by index field. Display questions as accordion triggers and answers as accordion content using Tailwind CSS purple/mystical theme."
+        }
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "summary": "Create enrollment form collecting name, email, and phone number with validation, positioned strategically throughout the landing page",
+      "acceptanceCriteria": [
+        "Form collects exactly three fields: name, email, phone",
+        "Form includes validation (required fields, email format, phone format)",
+        "Form is positioned strategically after hero, pricing, and final CTA sections",
+        "Form submissions are stored and viewable through admin dashboard",
+        "Mobile-friendly form design with clear error states"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/EnrollmentForm.tsx",
+          "operation": "create",
+          "description": "Create EnrollmentForm component with three fields (name, email, phone) using shadcn/ui Form components. Implement client-side validation (required fields, email format, phone number format) using react-hook-form with zod schema validation. Submit form data to backend using submitEnrollment(name, email, phone). Display success message on submission and error states for validation failures. Use Tailwind CSS purple/mystical theme with mobile-friendly responsive design."
+        },
+        {
+          "path": "frontend/src/hooks/useEnrollmentSubmission.ts",
+          "operation": "create",
+          "description": "Create custom hook to handle enrollment form submission. Use useMutation from @tanstack/react-query to call actor.submitEnrollment(name, email, phone). Handle loading, success, and error states. Return mutation function and state for use in EnrollmentForm component."
+        }
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "summary": "Implement mobile-first responsive design with fast loading optimized for Meta ads traffic, using purple/mystical theme and multiple strategically placed CTAs",
+      "acceptanceCriteria": [
+        "Landing page loads in under 3 seconds on mobile",
+        "Design is mobile-first with responsive breakpoints for tablet and desktop",
+        "Purple/mystical color theme matches the uploaded banner images",
+        "At least 4 'Enroll Now' CTAs are placed strategically throughout the page",
+        "Typography uses bold, conversion-focused headlines",
+        "Visual hierarchy clearly guides users from hero to enrollment"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Update global styles to include purple/mystical color theme variables (deep purples, golds, mystical accents) that match the uploaded banner images. Add custom font imports for bold, conversion-focused headlines. Define utility classes for CTA buttons with hover states and mobile-optimized touch targets. Ensure mobile-first responsive typography scaling."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend Tailwind theme with custom purple/mystical color palette (primary purple shades, gold accents, dark backgrounds) matching the banner images. Configure responsive breakpoints for mobile-first design. Add custom spacing and typography scales optimized for conversion-focused landing page with bold headlines."
+        },
+        {
+          "path": "frontend/src/pages/LandingPage.tsx",
+          "operation": "create",
+          "description": "Create LandingPage component that orchestrates all landing page sections (Hero, About, Curriculum, Certification, WhoIsItFor, Transformation, Pricing, Urgency, FAQ) with EnrollmentForm positioned strategically after Hero, Pricing, and at page bottom. Fetch landing page content using getLandingPageContent() and pass to child components. Implement 'Enroll Now' CTAs in at least 4 strategic locations (Hero, Pricing, Urgency, final CTA) that scroll to nearest EnrollmentForm. Ensure mobile-first responsive layout with fast loading using lazy loading for images. Apply purple/mystical theme throughout."
+        }
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "summary": "Build admin dashboard protected by Internet Identity authentication where admins can edit all landing page content sections",
+      "acceptanceCriteria": [
+        "Admin dashboard requires Internet Identity login for access",
+        "Dashboard provides editable fields for all major content sections",
+        "Changes to content are immediately reflected on public landing page",
+        "Dashboard includes sections for hero, about, curriculum, certification, who it's for, transformation, pricing, urgency, and FAQ"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/AdminDashboard.tsx",
+          "operation": "create",
+          "description": "Create AdminDashboard page component that requires Internet Identity authentication using the authorization component's useInternetIdentity hook. Check isCallerAdmin() from backend to verify admin role. Display navigation tabs for different content editing sections (Hero, About, Curriculum, Certification, WhoIsItFor, Transformation, Pricing, Urgency, FAQ, Batch Settings, Images, Enrollments, Section Visibility). Fetch landing page content using getLandingPageContent() and display in editable form fields. Use shadcn/ui Tabs component for section navigation. Apply consistent admin UI styling with Tailwind CSS. The authorization component is required for protecting admin routes."
+        },
+        {
+          "path": "frontend/src/components/admin/ContentEditor.tsx",
+          "operation": "create",
+          "description": "Create ContentEditor component for editing text content sections (hero, about, curriculum, certification, transformation, pricing, urgency). Accept section name, current content, and update function as props. Implement textarea/input fields using shadcn/ui Form components with save button. Call updateLandingPageContent() backend method on save with updated content. Show success/error feedback. Use react-hook-form for form state management."
+        },
+        {
+          "path": "frontend/src/hooks/useUpdateLandingPageContent.ts",
+          "operation": "create",
+          "description": "Create custom hook to update landing page content. Use useMutation from @tanstack/react-query to call actor.updateLandingPageContent(content). Invalidate 'landingPageContent' query on success to refresh data. Handle loading, success, and error states. Return mutation function and state for use in admin components."
+        },
+        {
+          "path": "frontend/src/hooks/useLandingPageContent.ts",
+          "operation": "create",
+          "description": "Create custom hook to fetch landing page content. Use useQuery from @tanstack/react-query with queryKey 'landingPageContent' to call actor.getLandingPageContent(). Enable query only when actor is available. Return query data and loading/error states for use throughout landing page and admin dashboard."
+        },
+        {
+          "path": "frontend/src/components/admin/ProtectedRoute.tsx",
+          "operation": "create",
+          "description": "Create ProtectedRoute component that wraps admin routes and enforces authentication. Use the authorization component's useInternetIdentity hook to check authentication status. Call isCallerAdmin() backend method to verify admin role. Display login prompt if not authenticated, access denied message if not admin, or render children if authenticated admin. Include loading states during authentication check. The authorization component is required for authentication."
+        }
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "summary": "Implement admin dashboard feature to update countdown timer target date and time in IST timezone",
+      "acceptanceCriteria": [
+        "Admin can set batch date and time through dashboard",
+        "Countdown timer on landing page updates to reflect new target date/time",
+        "Timezone is fixed to IST",
+        "Date picker and time picker are user-friendly"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/admin/BatchDateTimeEditor.tsx",
+          "operation": "create",
+          "description": "Create BatchDateTimeEditor component for updating countdown target date/time and batch date/time. Display current countdownTarget and batchDateTime from getLandingPageContent(). Provide date picker and time picker inputs using shadcn/ui Calendar and Input components. Convert selected date/time to nanoseconds timestamp for IST timezone. Update backend using updateLandingPageContent() with new countdownTarget and batchDateTime values. Show success/error feedback."
+        }
+      ]
+    },
+    {
+      "id": "REQ-14",
+      "summary": "Build admin dashboard FAQ management interface allowing admins to add, edit, delete, and reorder FAQ items",
+      "acceptanceCriteria": [
+        "Admin can add new FAQ items with question and answer fields",
+        "Admin can edit existing FAQ questions and answers",
+        "Admin can delete FAQ items with confirmation prompt",
+        "Admin can reorder FAQ items using drag-and-drop or move up/down buttons",
+        "Changes are immediately reflected on public FAQ section"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/admin/FaqManager.tsx",
+          "operation": "create",
+          "description": "Create FaqManager component for managing FAQ items. Fetch faqs array from getLandingPageContent(). Display list of FAQ items with edit/delete/reorder controls. Implement add new FAQ form with question and answer fields using shadcn/ui Form components. Use shadcn/ui Dialog for edit modal. Call addFaqItem(), updateFaqItem(), deleteFaqItem(), and reorderFaqItems() backend methods. Include confirmation dialog for delete using shadcn/ui AlertDialog. Implement move up/down buttons for reordering (drag-and-drop optional). Show success/error feedback."
+        },
+        {
+          "path": "frontend/src/hooks/useFaqMutations.ts",
+          "operation": "create",
+          "description": "Create custom hook with FAQ mutations (add, update, delete, reorder). Use useMutation from @tanstack/react-query for each operation calling actor.addFaqItem(), actor.updateFaqItem(), actor.deleteFaqItem(), and actor.reorderFaqItems(). Invalidate 'landingPageContent' query on success. Return mutation functions and states for use in FaqManager component."
+        }
+      ]
+    },
+    {
+      "id": "REQ-15",
+      "summary": "Implement admin dashboard feature to upload and manage images (instructor photo, hero banner) stored as static assets",
+      "acceptanceCriteria": [
+        "Admin can upload new instructor photo through dashboard",
+        "Admin can upload new hero banner image through dashboard",
+        "Uploaded images replace existing images on landing page",
+        "Images are stored in frontend/public/assets/generated directory",
+        "Image upload includes validation for file type and size",
+        "Dashboard displays current images before upload"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/admin/ImageUploader.tsx",
+          "operation": "create",
+          "description": "Create ImageUploader component for uploading instructor photo and hero banner. Display current instructorPhoto and heroBanner file paths from getLandingPageContent(). Provide file input with validation (image types: jpg, png; max size: 5MB) using shadcn/ui Input. On file selection, use FileReader to convert to base64, then save file to frontend/public/assets/generated directory (note: actual file write must be handled via build/deployment process; for demo, update backend fields with new file paths). Update backend using updateLandingPageContent() with new instructorPhoto and heroBanner paths. Show image previews before and after upload. Display success/error feedback."
+        }
+      ]
+    },
+    {
+      "id": "REQ-16",
+      "summary": "Create admin dashboard enrollment submissions view with search, filter, and CSV export",
+      "acceptanceCriteria": [
+        "Dashboard displays all enrollment form submissions in table format",
+        "Table shows name, email, phone, and submission timestamp",
+        "Admin can search enrollments by name, email, or phone",
+        "Admin can filter enrollments by date range",
+        "Admin can export all enrollments as CSV file",
+        "Table is paginated for large datasets"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/admin/EnrollmentsTable.tsx",
+          "operation": "create",
+          "description": "Create EnrollmentsTable component displaying enrollment submissions. Fetch submissions using getSubmissions() backend method. Display in table format using shadcn/ui Table component with columns: name, email, phone, timestamp (formatted). Implement search input to filter by name/email/phone. Add date range filter using shadcn/ui Calendar component. Implement pagination with page size controls. Add CSV export button that converts filtered data to CSV format and triggers download. Show loading state during data fetch."
+        },
+        {
+          "path": "frontend/src/hooks/useEnrollmentSubmissions.ts",
+          "operation": "create",
+          "description": "Create custom hook to fetch enrollment submissions. Use useQuery from @tanstack/react-query with queryKey 'enrollmentSubmissions' to call actor.getSubmissions(). Enable query only when actor is available and user is admin. Implement client-side filtering for search and date range. Return filtered submissions, loading/error states, and CSV export utility function."
+        },
+        {
+          "path": "frontend/src/utils/csvExport.ts",
+          "operation": "create",
+          "description": "Create utility function to convert enrollment submissions array to CSV format. Accept array of EnrollmentSubmission objects, generate CSV string with headers (Name, Email, Phone, Timestamp), format timestamp as readable date, and trigger browser download of CSV file with appropriate filename (e.g., enrollments-YYYY-MM-DD.csv)."
+        }
+      ]
+    },
+    {
+      "id": "REQ-17",
+      "summary": "Implement admin dashboard feature to toggle visibility of landing page sections without deleting content",
+      "acceptanceCriteria": [
+        "Admin dashboard lists all major landing page sections with toggle switches",
+        "Toggling a section off hides it from public landing page",
+        "Toggling a section on makes it visible on public landing page",
+        "Hidden sections retain their content for future use",
+        "Toggle state persists across page reloads"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/admin/SectionVisibilityToggle.tsx",
+          "operation": "create",
+          "description": "Create SectionVisibilityToggle component for managing section visibility. Fetch sectionVisibility object from getLandingPageContent(). Display toggle switches for each section (about, curriculum, certification, whoIsItFor, transformation, faq) using shadcn/ui Switch component with labels. On toggle change, update backend using updateLandingPageContent() with updated sectionVisibility object. Show success/error feedback. Apply consistent styling with clear labels for each section."
+        }
+      ]
+    },
+    {
+      "id": "REQ-20",
+      "summary": "Render the three uploaded images as static assets in the frontend: instructor photo in About section and hero banner in hero section",
+      "acceptanceCriteria": [
+        "Instructor photo is stored at frontend/public/assets/generated/InShot_20260222_034843248.jpg",
+        "Hero banner image is stored at frontend/public/assets/generated/file_00000000d4b87208bd56256b0f305a59.png",
+        "Instructor photo is displayed in About Sanjana Krishnan section",
+        "Hero banner image is displayed in hero section with countdown timer overlay",
+        "Images are optimized for web with appropriate compression",
+        "Images are responsive and display correctly on mobile and desktop"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/generated/InShot_20260222_034843248.jpg",
+          "operation": "create",
+          "description": "Place the uploaded instructor photo (woman in teal blazer reading tarot cards) at this exact path for use in the About Sanjana Krishnan section. This image will be referenced in AboutSection component as a static asset."
+        },
+        {
+          "path": "frontend/public/assets/generated/file_00000000d4b87208bd56256b0f305a59.png",
+          "operation": "create",
+          "description": "Place the uploaded hero banner image (Professional Tarot Certification mystical banner) at this exact path for use in the hero section. This image will be referenced in Hero component as a static asset with countdown timer overlay."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Update App component to configure routing for public landing page (/) and admin dashboard (/admin). Use react-router-dom for routing. Wrap admin route with ProtectedRoute component to enforce authentication and admin role. Import and render LandingPage for root route and AdminDashboard for /admin route. The authorization component is required for protecting admin routes; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/Navigation.tsx",
+          "operation": "create",
+          "description": "Create Navigation component for authenticated admins to switch between public landing page and admin dashboard. Use the authorization component's useInternetIdentity hook to check authentication status and isCallerAdmin() to verify admin role. Display navigation links only for authenticated admins. Include login/logout button using the authorization component. Apply Tailwind CSS styling with purple/mystical theme. The authorization component is required for authentication."
+        }
+      ]
+    }
+  ]
+}

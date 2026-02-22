@@ -1,0 +1,376 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-22T15:08:55.173Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 20,
+    "implemented": 17,
+    "items": [
+      {
+        "id": "REQ-1",
+        "summary": "Create a public landing page hero section with uploaded mystical banner image (file_00000000d4b87208bd56256b0f305a59.png or file_00000000d4b87208bd56256b0f305a59-1.png), live countdown timer to February 25, 2025 at 8:30 PM IST, and prominent 'Enroll Now' CTA button",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/Hero.tsx",
+          "frontend/src/hooks/useCountdown.ts"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/Hero.tsx",
+          "frontend/src/hooks/useCountdown.ts"
+        ]
+      },
+      {
+        "id": "REQ-10",
+        "summary": "Create enrollment form collecting name, email, and phone number with form validation, positioned after key conversion points throughout the landing page",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/EnrollmentForm.tsx",
+          "frontend/src/hooks/useEnrollmentSubmission.ts"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/EnrollmentForm.tsx",
+          "frontend/src/hooks/useEnrollmentSubmission.ts"
+        ]
+      },
+      {
+        "id": "REQ-11",
+        "summary": "Implement mobile-first responsive design with fast loading optimized for Meta ads traffic, using Tailwind CSS with purple/mystical theme matching the uploaded banner images, bold headlines, clear visual hierarchy, and multiple strategically placed 'Enroll Now' CTAs throughout the page",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/index.css",
+          "frontend/tailwind.config.js",
+          "frontend/src/pages/LandingPage.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/index.css",
+          "frontend/tailwind.config.js",
+          "frontend/src/pages/LandingPage.tsx"
+        ]
+      },
+      {
+        "id": "REQ-12",
+        "summary": "Build admin dashboard protected by Internet Identity authentication where admins can edit all landing page content sections (hero text, about Sanjana bio, curriculum details, certification copy, who it's for list, transformation journey, pricing, urgency messaging, FAQ items)",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/AdminDashboard.tsx",
+          "frontend/src/components/admin/ContentEditor.tsx",
+          "frontend/src/hooks/useUpdateLandingPageContent.ts",
+          "frontend/src/hooks/useLandingPageContent.ts",
+          "frontend/src/components/admin/ProtectedRoute.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/AdminDashboard.tsx",
+          "frontend/src/components/admin/ContentEditor.tsx",
+          "frontend/src/hooks/useUpdateLandingPageContent.ts",
+          "frontend/src/hooks/useLandingPageContent.ts"
+        ]
+      },
+      {
+        "id": "REQ-13",
+        "summary": "Implement admin dashboard feature to update countdown timer target date and time, allowing admins to set future batch dates and times in IST timezone",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/admin/BatchDateTimeEditor.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/admin/BatchDateTimeEditor.tsx"
+        ]
+      },
+      {
+        "id": "REQ-14",
+        "summary": "Build admin dashboard FAQ management interface allowing admins to add new FAQ items, edit existing questions and answers, delete FAQ items, and reorder FAQ items",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/admin/FaqManager.tsx",
+          "frontend/src/hooks/useFaqMutations.ts"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/admin/FaqManager.tsx",
+          "frontend/src/hooks/useFaqMutations.ts"
+        ]
+      },
+      {
+        "id": "REQ-15",
+        "summary": "Implement admin dashboard feature to upload and manage images (instructor photo, hero banner) with ability to swap existing images with new uploads, ensuring images are stored as static assets in frontend/public/assets/generated and referenced throughout the landing page",
+        "status": "missing",
+        "plannedFiles": [
+          "frontend/src/components/admin/ImageUploader.tsx"
+        ],
+        "matchedFiles": []
+      },
+      {
+        "id": "REQ-16",
+        "summary": "Create admin dashboard enrollment submissions view displaying all form submissions (name, email, phone) with timestamp, search/filter functionality, and CSV export capability",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/admin/EnrollmentsTable.tsx",
+          "frontend/src/hooks/useEnrollmentSubmissions.ts",
+          "frontend/src/utils/csvExport.ts"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/admin/EnrollmentsTable.tsx",
+          "frontend/src/hooks/useEnrollmentSubmissions.ts",
+          "frontend/src/utils/csvExport.ts"
+        ]
+      },
+      {
+        "id": "REQ-17",
+        "summary": "Implement admin dashboard feature to toggle visibility of landing page sections (about, curriculum, certification, who it's for, transformation, FAQ) allowing admins to show or hide sections without deleting content",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/admin/SectionVisibilityToggle.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/admin/SectionVisibilityToggle.tsx"
+        ]
+      },
+      {
+        "id": "REQ-18",
+        "summary": "Store all enrollment form submissions (name, email, phone, timestamp) in backend Motoko actor with stable storage to persist data across canister upgrades",
+        "status": "unknown",
+        "plannedFiles": [],
+        "matchedFiles": []
+      },
+      {
+        "id": "REQ-19",
+        "summary": "Store all landing page content (hero text, about section, curriculum, certification copy, who it's for, transformation journey, pricing, urgency messaging, FAQ items, batch date/time, countdown target, section visibility toggles) in backend Motoko actor with stable storage and provide methods for authenticated admins to read and update content",
+        "status": "unknown",
+        "plannedFiles": [],
+        "matchedFiles": []
+      },
+      {
+        "id": "REQ-2",
+        "summary": "Create 'About Sanjana Krishnan' section featuring the professional instructor photo (InShot_20260222_034843248.jpg) showing woman in teal blazer reading tarot cards, with biography content emphasizing credibility and professional authority",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/AboutSection.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/AboutSection.tsx"
+        ]
+      },
+      {
+        "id": "REQ-20",
+        "summary": "Render the three uploaded images as static assets in the frontend: instructor photo (InShot_20260222_034843248.jpg) in About Sanjana section, and hero banner image (file_00000000d4b87208bd56256b0f305a59.png or file_00000000d4b87208bd56256b0f305a59-1.png) in hero section, placed in frontend/public/assets/generated directory",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/public/assets/generated/InShot_20260222_034843248.jpg",
+          "frontend/public/assets/generated/file_00000000d4b87208bd56256b0f305a59.png",
+          "frontend/src/App.tsx",
+          "frontend/src/components/Navigation.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/App.tsx"
+        ]
+      },
+      {
+        "id": "REQ-3",
+        "summary": "Build comprehensive course curriculum section displaying the complete 2-phase program structure: Phase 1 Foundation Level (Tarot Basics, Card System Understanding including Major Arcana, Minor Arcana, Court Cards, Interpretation Skills with upright/reversed meanings, Spreads including 1-card, 3-card, Past-Present-Future spreads, Practical Skills) and Phase 2 Professional Level (Advanced Reading Techniques, Specialized Readings for love/relationships/career/finance, Professional Spreads including Celtic Cross, Client Handling, Energy Management, Confidence Building)",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/CurriculumSection.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/CurriculumSection.tsx"
+        ]
+      },
+      {
+        "id": "REQ-4",
+        "summary": "Create IPHM UK Accredited Certification section highlighting that students receive internationally recognized IPHM UK certification upon completion, with professional credibility messaging and certification badge/seal visual",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/CertificationSection.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/CertificationSection.tsx"
+        ]
+      },
+      {
+        "id": "REQ-5",
+        "summary": "Build 'Who This Course Is For' section listing target audiences: absolute beginners, spiritual enthusiasts, Reiki healers, coaches & therapists, women seeking professional skill development, those wanting structured tarot mastery, with clear messaging that no prior experience is required",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/WhoIsItForSection.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/WhoIsItForSection.tsx"
+        ]
+      },
+      {
+        "id": "REQ-6",
+        "summary": "Create transformation journey section showing before/after states: Before (Confusion, Fear of wrong interpretation, Dependence on guidebooks, Inconsistent readings) vs After (Structured clarity, Confident delivery, Professional credibility, Ethical awareness, Practical competence)",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/TransformationSection.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/TransformationSection.tsx"
+        ]
+      },
+      {
+        "id": "REQ-7",
+        "summary": "Build investment/pricing section displaying ₹4,999 one-time fee with clear value proposition including: Complete structured training, Professional techniques, Certification, Live guidance, Practical application, with prominent 'Enroll Now' CTA",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/PricingSection.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/PricingSection.tsx"
+        ]
+      },
+      {
+        "id": "REQ-8",
+        "summary": "Create urgency section with batch date (25th February, 8:30 PM IST), limited seats messaging due to interactive format, and scarcity-driven copy to drive immediate enrollment for cold Meta ad traffic",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/UrgencySection.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/UrgencySection.tsx"
+        ]
+      },
+      {
+        "id": "REQ-9",
+        "summary": "Build comprehensive FAQ section with common questions and answers about the Combined Tarot Certification Course, designed to address objections and build trust for cold traffic",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/FaqSection.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/FaqSection.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "backend/authorization/MixinAuthorization.mo",
+    "backend/authorization/access-control.mo",
+    "backend/main.mo",
+    "build-request.json",
+    "build-template/Dockerfile",
+    "build-template/LICENSE",
+    "build-template/README.md",
+    "build-template/deploy.sh",
+    "build-template/icp.yaml",
+    "build-template/package.json",
+    "build-template/pnpm-lock.yaml",
+    "build-template/pnpm-workspace.yaml",
+    "build-template/scripts/prune-unused-images.js",
+    "build-template/scripts/resize-images.js",
+    "build-template/src/backend/canister.yaml",
+    "build-template/src/backend/system-idl/aaaaa-aa.did",
+    "build-template/src/frontend/canister.yaml",
+    "build-template/src/frontend/components.json",
+    "build-template/src/frontend/env.json",
+    "build-template/src/frontend/eslint-rules/no-bigint-in-query-keys.js",
+    "build-template/src/frontend/eslint-rules/require-internet-identity-provider.js",
+    "build-template/src/frontend/eslint.config.js",
+    "build-template/src/frontend/package.json",
+    "build-template/src/frontend/postcss.config.js",
+    "build-template/src/frontend/src/components/ui/accordion.tsx",
+    "build-template/src/frontend/src/components/ui/alert-dialog.tsx",
+    "build-template/src/frontend/src/components/ui/alert.tsx",
+    "build-template/src/frontend/src/components/ui/aspect-ratio.tsx",
+    "build-template/src/frontend/src/components/ui/avatar.tsx",
+    "build-template/src/frontend/src/components/ui/badge.tsx",
+    "build-template/src/frontend/src/components/ui/breadcrumb.tsx",
+    "build-template/src/frontend/src/components/ui/button.tsx",
+    "build-template/src/frontend/src/components/ui/calendar.tsx",
+    "build-template/src/frontend/src/components/ui/card.tsx",
+    "build-template/src/frontend/src/components/ui/carousel.tsx",
+    "build-template/src/frontend/src/components/ui/chart.tsx",
+    "build-template/src/frontend/src/components/ui/checkbox.tsx",
+    "build-template/src/frontend/src/components/ui/collapsible.tsx",
+    "build-template/src/frontend/src/components/ui/command.tsx",
+    "build-template/src/frontend/src/components/ui/context-menu.tsx",
+    "build-template/src/frontend/src/components/ui/dialog.tsx",
+    "build-template/src/frontend/src/components/ui/drawer.tsx",
+    "build-template/src/frontend/src/components/ui/dropdown-menu.tsx",
+    "build-template/src/frontend/src/components/ui/form.tsx",
+    "build-template/src/frontend/src/components/ui/hover-card.tsx",
+    "build-template/src/frontend/src/components/ui/input-otp.tsx",
+    "build-template/src/frontend/src/components/ui/input.tsx",
+    "build-template/src/frontend/src/components/ui/label.tsx",
+    "build-template/src/frontend/src/components/ui/menubar.tsx",
+    "build-template/src/frontend/src/components/ui/navigation-menu.tsx",
+    "build-template/src/frontend/src/components/ui/pagination.tsx",
+    "build-template/src/frontend/src/components/ui/popover.tsx",
+    "build-template/src/frontend/src/components/ui/progress.tsx",
+    "build-template/src/frontend/src/components/ui/radio-group.tsx",
+    "build-template/src/frontend/src/components/ui/resizable.tsx",
+    "build-template/src/frontend/src/components/ui/scroll-area.tsx",
+    "build-template/src/frontend/src/components/ui/select.tsx",
+    "build-template/src/frontend/src/components/ui/separator.tsx",
+    "build-template/src/frontend/src/components/ui/sheet.tsx",
+    "build-template/src/frontend/src/components/ui/sidebar.tsx",
+    "build-template/src/frontend/src/components/ui/skeleton.tsx",
+    "build-template/src/frontend/src/components/ui/slider.tsx",
+    "build-template/src/frontend/src/components/ui/sonner.tsx",
+    "build-template/src/frontend/src/components/ui/switch.tsx",
+    "build-template/src/frontend/src/components/ui/table.tsx",
+    "build-template/src/frontend/src/components/ui/tabs.tsx",
+    "build-template/src/frontend/src/components/ui/textarea.tsx",
+    "build-template/src/frontend/src/components/ui/toggle-group.tsx",
+    "build-template/src/frontend/src/components/ui/toggle.tsx",
+    "build-template/src/frontend/src/components/ui/tooltip.tsx",
+    "build-template/src/frontend/src/hooks/use-mobile.tsx",
+    "build-template/src/frontend/src/lib/utils.ts",
+    "build-template/src/frontend/tsconfig.json",
+    "build-template/src/frontend/vite.config.js",
+    "build-template/tsconfig.json",
+    "caffeine.lock.json",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/src/App.tsx",
+    "frontend/src/backend.d.ts",
+    "frontend/src/backend.ts",
+    "frontend/src/components/AboutSection.tsx",
+    "frontend/src/components/CertificationSection.tsx",
+    "frontend/src/components/CurriculumSection.tsx",
+    "frontend/src/components/EnrollmentForm.tsx",
+    "frontend/src/components/FaqSection.tsx",
+    "frontend/src/components/Footer.tsx",
+    "frontend/src/components/Hero.tsx",
+    "frontend/src/components/PricingSection.tsx",
+    "frontend/src/components/TransformationSection.tsx",
+    "frontend/src/components/UrgencySection.tsx",
+    "frontend/src/components/WhoIsItForSection.tsx",
+    "frontend/src/components/admin/BatchDateTimeEditor.tsx",
+    "frontend/src/components/admin/ContentEditor.tsx",
+    "frontend/src/components/admin/EnrollmentsTable.tsx",
+    "frontend/src/components/admin/FaqManager.tsx",
+    "frontend/src/components/admin/SectionVisibilityToggle.tsx",
+    "frontend/src/config.ts",
+    "frontend/src/declarations/backend.did.d.ts",
+    "frontend/src/declarations/backend.did.js",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useCountdown.ts",
+    "frontend/src/hooks/useEnrollmentSubmission.ts",
+    "frontend/src/hooks/useEnrollmentSubmissions.ts",
+    "frontend/src/hooks/useFaqMutations.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/hooks/useLandingPageContent.ts",
+    "frontend/src/hooks/useQueries.ts",
+    "frontend/src/hooks/useUpdateLandingPageContent.ts",
+    "frontend/src/index.css",
+    "frontend/src/main.tsx",
+    "frontend/src/pages/AdminDashboard.tsx",
+    "frontend/src/pages/LandingPage.tsx",
+    "frontend/src/ui-summary.json",
+    "frontend/src/utils/StorageClient.ts",
+    "frontend/src/utils/csvExport.ts",
+    "frontend/src/utils/urlParams.ts",
+    "frontend/tailwind.config.js",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}
